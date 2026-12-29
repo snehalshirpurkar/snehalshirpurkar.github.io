@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -46,39 +45,91 @@
             text-decoration: none;
             margin-right: 22px;
         }
+
         nav a.active {
             text-decoration: underline;
             text-underline-offset: 4px;
         }
+
         nav a:hover {
             text-decoration: underline;
         }
 
+        .intro {
+            margin-bottom: 35px;
+            max-width: 850px;
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* Reading list */
         ul {
             padding-left: 25px;
             margin-top: 8px;
             list-style-type: disc;
         }
+
         li {
             padding-left: 3px;
+            margin-bottom: 9px;
+        }
+
+        /* Expandable book titles */
+        details {
             margin-bottom: 5px;
         }
 
-        li a {
+        summary {
+            cursor: pointer;
+            list-style: none;
             color: #333333;
-            text-decoration: none;
         }
 
-        li a:hover {
-            color: #287783;
-            text-decoration: underline;
+        summary::-webkit-details-marker {
+            display: none;
         }
 
-        .link-icon {
-            color: #287783;
-            font-size: 13px;
-            margin-left: 5px;
+        summary::marker {
+            content: "";
         }
+
+        summary:hover {
+            color: #287783;
+        }
+
+        details[open] summary {
+            color: #287783;
+        }
+
+        /* Box containing your thoughts */
+        .note-content {
+            margin-top: 12px;
+            margin-bottom: 20px;
+            padding: 20px 24px;
+            max-width: 800px;
+            background-color: #fafafa;
+            border: 1px solid #e5e5e5;
+            border-radius: 3px;
+
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 15px;
+            line-height: 1.9;
+            color: #444444;
+        }
+
+        .note-content p {
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .note-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        .note-placeholder {
+            color: #888888;
+        }
+
     </style>
 </head>
 
@@ -86,270 +137,344 @@
 
     <h1>Snehal Shirpurkar</h1>
 
-<nav>
-    <a href="index.html">About</a>
-    <a href="research.html">Research</a>
-    <a href="reading-notes.html" class="active">Reading Notes</a>
-    <a href="archive.html">Archive</a>
-</nav>
-    
-<p class="intro">
-    this is an ongoing collection of reading notes, reflections, and occasional thoughts on things I've read. They are not intended as reviews or summaries, but as a record of ideas, questions, and passages that stayed with me (so that I remember better). For fiction, I don't take notes, but want to record how reading these made me feel. for the non-fiction books, i will try to summarize the book and add some thoughts.
-</p>
+    <nav>
+        <a href="index.html">About</a>
+        <a href="reading-notes.html" class="active">Reading Notes</a>
+        <a href="research.html">Research</a>
+        <a href="archive.html">Archive</a>
+    </nav>
+
+    <p class="intro">
+        this is an ongoing collection of reading notes, reflections, and occasional thoughts on things I've read. They are not intended as reviews or summaries, but as a record of ideas, questions, and passages that stayed with me (so that I remember better). For fiction, I don't take notes, but want to record how reading these made me feel. for the non-fiction books, i will try to summarize the book and add some thoughts.
+    </p>
 
     <ul>
+
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">absolute jafar by sarnath banerjee</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>absolute jafar by sarnath banerjee</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">talking poems: conversations with poets by eunice de souza</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>talking poems: conversations with poets by eunice de souza</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">lessons in state capacity from delhi's schools by yamini aiyar</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>lessons in state capacity from delhi's schools by yamini aiyar</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">detransition, baby by torrey peters</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>detransition, baby by torrey peters</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">we both laughed in pleasure by lou sullivan</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>we both laughed in pleasure by lou sullivan</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">disposession without development by michael levien</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>disposession without development by michael levien</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">hachette book of indian detective fiction</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>hachette book of indian detective fiction</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">my son's inheritance by aparna vaidik</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>my son's inheritance by aparna vaidik</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">diwali in muzaffarnagar by tanuj solanki</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>diwali in muzaffarnagar by tanuj solanki</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">remnants of a separation a history of the partition through material memory by aanchal malhotra</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>remnants of a separation a history of the partition through material memory by aanchal malhotra</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">sakina's kiss by vivek shanbhag</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>sakina's kiss by vivek shanbhag</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">i deliver parcels in beijing by anyan hu</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>i deliver parcels in beijing by anyan hu</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-    <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">family planning by karan mahajan</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>family planning by karan mahajan</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">the billionare raj by james crabtree</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>the billionare raj by james crabtree</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">building china: informal work and the new precariat by sarah swider</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>building china: informal work and the new precariat by sarah swider</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">the vegetarian by han kang</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>the vegetarian by han kang</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-            <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">animal acts by han kang</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>animal acts by han kang</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-            <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">cobalt blue by sachin kundalkar</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>cobalt blue by sachin kundalkar</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">a burning by megha majumdar</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>a burning by megha majumdar</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">em and the big hoom by jerry pinto</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>em and the big hoom by jerry pinto</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">murder in mahim by jerry pinto</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>murder in mahim by jerry pinto</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">the education of yuri by jerry pinto</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>the education of yuri by jerry pinto</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
-    </ul>
 
-        <ul>
         <li>
-            <a href="YOUR_NOTE_LINK_HERE">neon noon by tanuj solanki</a>
-            <span class="link-icon">↗</span>
+            <details>
+                <summary>neon noon by tanuj solanki</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
         </li>
+
+        <li>
+            <details>
+                <summary>how china escaped shock therapy by isabella m. weber</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>capitalism with chinese characteristics by yasheng huang</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>factions and finance in china by victor c. shih</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>back-alley banking by kellee s. tsai</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>the great urban transformation by you-tien hsing</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>chinese small property by shitong qiao</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>against the law by ching kwan lee</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>organization through division and exclusion by fei-ling wang</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>seeking truth and hiding facts by jeremy l. wallace</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>red roulette by desmond shum</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>how china escaped the poverty trap by yuen yuen ang</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>the rise of china's industrial policy by barry naughton</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
+        <li>
+            <details>
+                <summary>the gilded cage by ya-wen lei</summary>
+                <div class="note-content">
+                    <p class="note-placeholder">Add your thoughts here...</p>
+                </div>
+            </details>
+        </li>
+
     </ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">how china escaped shock therapy by isabella m. weber</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">capitalism with chinese characteristics by yasheng huang</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">factions and finance in china by victor c. shih</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">back-alley banking by kellee s. tsai</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">the great urban transformation by you-tien hsing</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">chinese small property by shitong qiao</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">against the law by ching kwan lee</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">organization through division and exclusion by fei-ling wang</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">seeking truth and hiding facts by jeremy l. wallace</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">red roulette by desmond shum</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">how china escaped the poverty trap by yuen yuen ang</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">the rise of china's industrial policy by barry naughton</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-<ul>
-    <li>
-        <a href="YOUR_NOTE_LINK_HERE">the gilded cage by ya-wen lei</a>
-        <span class="link-icon">↗</span>
-    </li>
-</ul>
-
-
 
 </body>
 </html>
